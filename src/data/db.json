@@ -1,0 +1,68 @@
+{
+    "notes": [
+        {
+            "id": "d5f4e4de-16c4-4280-8658-092e350fa88a",
+            "title": "Aprender TypeScript",
+            "content": "Repasar tipos genericos e interfaces"
+        },
+        {
+            "id": "ba687855-ef73-4591-a8d4-0e41b5f36184",
+            "title": "Configurar ESLint",
+            "content": "Anadir reglas de estilo al proyecto"
+        },
+        {
+            "id": "df10700f-18ae-41ea-9e8e-16583023b8db",
+            "title": "Cosas de Pepe",
+            "content": "Revisar los apuntes de Node.js",
+            "owner": "Pepe",
+            "tags": [
+                "Node",
+                "JS"
+            ]
+        },
+        {
+            "title": "Nota de cosa por hacer",
+            "content": "Debo hacer cosas de la nota",
+            "owner": "Yo mismo",
+            "tags": [
+                "TS",
+                "JS"
+            ],
+            "id": "6aad69f6-82d2-4549-803c-440bd8a796ba"
+        }
+    ],
+    "users": [],
+    "products": [
+        {
+            "id": "1",
+            "name": "Producto 1",
+            "description": "Camiseta de algodón con el escudo del equipo",
+            "price": 10.99,
+            "image": "https://via.placeholder.com/150",
+            "category": "ropa"
+        },
+        {
+            "id": "2",
+            "name": "Taza Node.js",
+            "description": "Taza con el logo de Node.js",
+            "price": 9.99,
+            "image": "https://via.placeholder.com/150",
+            "category": "accesorios"
+        },
+        {
+            "id": "3",
+            "name": "Stickers Pack",
+            "description": "Pack de stickers de tecnologias web",
+            "price": 4.99,
+            "image": "https://via.placeholder.com/150",
+            "category": "accesorios"
+        },
+        {
+            "name": "Camiseta de rayas horizontales",
+            "price": 65,
+            "description": "Una camiseta de algodon con rayas horizontales",
+            "inStock": true,
+            "id": "cd6d7059-4f99-4fd1-9453-aa4e402bc300"
+        }
+    ]
+}
